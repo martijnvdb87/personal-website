@@ -1,34 +1,45 @@
 <script setup lang="ts">
-import { ref, watch } from 'vue';
-import { useRoute } from 'vue-router';
+import { ref, watch } from "vue";
+import { useRoute } from "vue-router";
 
 const route = useRoute();
 
-const afterMountedPath = ref('');
+const afterMountedPath = ref("");
 
 type MenuItem = {
-  name: string,
-  path: string
-}
+  name: string;
+  path: string;
+};
 
-const animateMenuIndicator = (): void => {const currentMenuItemIndex = menuItems.findIndex(path => path.path === route.path);
-  const previousMenuItemIndex = menuItems.findIndex(path => path.path === afterMountedPath.value);
+const animateMenuIndicator = (): void => {
+  const currentMenuItemIndex = menuItems.findIndex(
+    (path) => path.path === route.path,
+  );
+  const previousMenuItemIndex = menuItems.findIndex(
+    (path) => path.path === afterMountedPath.value,
+  );
 
-  if(previousMenuItemIndex > -1) {
+  if (previousMenuItemIndex > -1) {
     const previousElement = menu.value[previousMenuItemIndex];
-    const previousIndicator = previousElement.querySelector('.menu__item-indicator');
+    const previousIndicator = previousElement.querySelector(
+      ".menu__item-indicator",
+    );
     const previousRect = previousIndicator.getBoundingClientRect();
 
     const currentElement = menu.value[currentMenuItemIndex];
 
-    if(!currentElement) {
+    if (!currentElement) {
       return;
     }
 
-    const previousAnchor = previousElement?.querySelector('a');
-    const currentAnchor = currentElement?.querySelector('a');
-    const currentIndicator = currentElement?.querySelector('.menu__item-indicator');
-    const currentIndicatorInner = currentElement?.querySelector('.menu__item-indicator-inner');
+    const previousAnchor = previousElement?.querySelector("a");
+    const currentAnchor = currentElement?.querySelector("a");
+    const currentIndicator = currentElement?.querySelector(
+      ".menu__item-indicator",
+    );
+    const currentIndicatorInner = currentElement?.querySelector(
+      ".menu__item-indicator-inner",
+    );
     const currentRect = currentIndicator?.getBoundingClientRect();
 
     const previousAnchorComputedStyle = getComputedStyle(previousAnchor);
@@ -37,41 +48,53 @@ const animateMenuIndicator = (): void => {const currentMenuItemIndex = menuItems
     const offsetX = previousRect.x - currentRect.x;
     const offsetY = previousRect.y - currentRect.y;
 
-    const previousAnchorWidth = previousAnchor.clientWidth - (parseFloat(previousAnchorComputedStyle.paddingLeft) + parseFloat(previousAnchorComputedStyle.paddingRight));
-    const currentAnchorWidth = currentAnchor.clientWidth - (parseFloat(currentAnchorComputedStyle.paddingLeft) + parseFloat(currentAnchorComputedStyle.paddingRight));
+    const previousAnchorWidth =
+      previousAnchor.clientWidth -
+      (parseFloat(previousAnchorComputedStyle.paddingLeft) +
+        parseFloat(previousAnchorComputedStyle.paddingRight));
+    const currentAnchorWidth =
+      currentAnchor.clientWidth -
+      (parseFloat(currentAnchorComputedStyle.paddingLeft) +
+        parseFloat(currentAnchorComputedStyle.paddingRight));
 
     const scaleX = previousAnchorWidth / currentAnchorWidth;
 
-    currentIndicator.style.transitionDuration = '0ms';
-    currentIndicatorInner.style.transitionDuration = '0ms';
+    currentIndicator.style.transitionDuration = "0ms";
+    currentIndicatorInner.style.transitionDuration = "0ms";
     currentIndicator.style.transform = `translateX(${offsetX}px) translateY(${offsetY}px)`;
     currentIndicatorInner.style.transform = `scaleX(${scaleX})`;
 
     setTimeout(() => {
-      currentIndicator.style.transitionDuration = '';
-      currentIndicatorInner.style.transitionDuration = '';
+      currentIndicator.style.transitionDuration = "";
+      currentIndicatorInner.style.transitionDuration = "";
       currentIndicator.style.transform = ``;
       currentIndicatorInner.style.transform = ``;
     });
   }
 };
 
-const menuItems: MenuItem[] = [{
-  name: 'About',
-  path: '/'
-},{
-  name: 'Work',
-  path: '/work/'
-},{
-  name: 'Projects',
-  path: '/projects/'
-},{
-  name: 'Education',
-  path: '/education/'
-},{
-  name: 'Resume',
-  path: '/resume/'
-}];
+const menuItems: MenuItem[] = [
+  {
+    name: "About",
+    path: "/",
+  },
+  {
+    name: "Work",
+    path: "/work/",
+  },
+  {
+    name: "Projects",
+    path: "/projects/",
+  },
+  {
+    name: "Certificates",
+    path: "/certificates/",
+  },
+  {
+    name: "Resume",
+    path: "/resume/",
+  },
+];
 
 const menu = ref();
 
@@ -85,8 +108,15 @@ watch(route, () => {
   <div class="menu">
     <div class="container">
       <ol class="menu__list">
-        <li ref="menu" v-for="{name, path} in menuItems" :class="['menu__item', route.path === path ? 'menu__item--active' : '']">
-          <router-link :data-text="name" :to="path">{{name}}</router-link>
+        <li
+          ref="menu"
+          v-for="{ name, path } in menuItems"
+          :class="[
+            'menu__item',
+            route.path === path ? 'menu__item--active' : '',
+          ]"
+        >
+          <router-link :data-text="name" :to="path">{{ name }}</router-link>
           <div class="menu__item-indicator">
             <div class="menu__item-indicator-inner"></div>
           </div>
@@ -161,7 +191,9 @@ watch(route, () => {
     height: 3rem;
     color: var(--gray-500);
     text-decoration: none;
-    transition: transform ease 320ms, background-color ease 320ms;
+    transition:
+      transform ease 320ms,
+      background-color ease 320ms;
     white-space: nowrap;
     font-weight: 600;
     color: transparent;

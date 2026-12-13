@@ -20,25 +20,15 @@ import Skills from "./Skills.vue";
           >
             <Skills
               :labels="[
-                Skill.Javascript,
                 Skill.Typescript,
-                Skill.Sql,
                 Skill.PostgreSQL,
-                Skill.Html,
-                Skill.Css,
                 Skill.React,
-                Skill.ReactNative,
-                Skill.RestApi,
-                Skill.Saml,
-                Skill.Git,
                 Skill.Aws,
                 Skill.Fhir,
                 Skill.Docker,
-                Skill.Ddd,
-                Skill.Solid,
-                Skill.Oop,
-                Skill.Dry,
-                Skill.TDD,
+                Skill.Terraform,
+                Skill.CiCd,
+                Skill.AiEngineering,
                 Skill.UnitTesting,
                 Skill.IntegrationTesting,
                 Skill.E2ETesting,
@@ -47,43 +37,46 @@ import Skills from "./Skills.vue";
             />
             <ul>
               <li>
-                <SegmentLead>Authorization system</SegmentLead> Added a new
-                authorization system to give more fine-grained access control
-                for healthcare professionals and Ksyos employees throughout
-                whole the medical platform
+                <SegmentLead>Authorization system</SegmentLead>
+                Added a fine-grained authorization system across the medical
+                platform for healthcare professionals and staff.
               </li>
               <li>
-                <SegmentLead>Patient privacy</SegmentLead> Made the medical
-                platform comform to the
+                <SegmentLead>Patient privacy</SegmentLead>
+                Achieved
                 <Link
                   href="https://www.nen.nl/nen-7513-2024-nl-329182"
                   target="_blank"
                   >NEN 7513</Link
                 >
-                patient privacy standard, to ensure patients get full insight
-                into whom is accessing their medical data by implementing
-                developer friendly and scaleable access logging throughout the
-                platform
+                patient privacy compliance by implementing scalable access
+                logging across the medical platform, giving patients full
+                visibility into data access.
               </li>
               <li>
-                <SegmentLead>SAML SSO</SegmentLead> Set up multiple SAML SSO's
-                to give healthcare professionals seemless access to partner
-                platforms
+                <SegmentLead>SAML SSO</SegmentLead> Set up multiple SAML SSO
+                integrations to give healthcare professionals seamless access to
+                partner platforms.
               </li>
               <li>
-                <SegmentLead>Medical services</SegmentLead> Succesfully
-                developed and maintained medical services with tight deadlines
+                <SegmentLead>Medical services</SegmentLead> Successfully
+                developed and maintained medical services under tight deadlines.
               </li>
               <li>
                 <SegmentLead>Testing</SegmentLead> Added a testing utility
-                function to create dummy users with specific permissions to
-                simplify writing unit and integration tests
+                function to generate dummy users with specific permissions,
+                simplifying unit and integration testing.
+              </li>
+              <li>
+                <SegmentLead>Scrum Master</SegmentLead> Facilitated agile
+                ceremonies, ensured adherence to Scrum practices, and helped the
+                team continuously improve their processes.
               </li>
             </ul>
           </Segment>
           <Segment
             title="Senior full-stack developer / Software architect"
-            content="SkillsTown"
+            content="SkillsTown (NCOI Group)"
             subtitle="March 2019 - September 2022"
             href="https://skillstown.com/"
             target="_blank"
@@ -94,96 +87,95 @@ import Skills from "./Skills.vue";
                 Skill.Javascript,
                 Skill.Typescript,
                 Skill.CSharpDotNet,
-                Skill.Sql,
                 Skill.MySQL,
                 Skill.MongoDB,
-                Skill.Html,
-                Skill.Css,
                 Skill.Laravel,
                 Skill.React,
                 Skill.Vue,
-                Skill.Svelte,
-                Skill.RestApi,
-                Skill.Git,
                 Skill.OpenIdConnect,
+                Skill.Redis,
                 Skill.Saml,
                 Skill.OAuth,
-                Skill.Wordpress,
-                Skill.WooCommerce,
-                Skill.Moodle,
                 Skill.Aws,
-                Skill.Solid,
-                Skill.Oop,
-                Skill.Dry,
                 Skill.UnitTesting,
-                Skill.IntegrationTesting,
               ]"
             />
             <ul>
               <li>
-                <SegmentLead>Interoperability</SegmentLead> Implemented
+                <SegmentLead>Interoperability</SegmentLead>
+                Implemented
                 <Link
                   href="https://en.wikipedia.org/wiki/Learning_Tools_Interoperability"
                   target="_blank"
                   >LTI 1.3</Link
                 >
-                which allowed us to contract the biggest customer in the history
-                of the company
+                to win the contract with
+                <Link href="https://belastingdienst.nl/" target="_blank"
+                  >Belastingdienst</Link
+                >, the largest customer in the company's history.
               </li>
               <li>
-                <SegmentLead>SAML SSO</SegmentLead> Automated the
+                <SegmentLead>SAML SSO</SegmentLead>
+                Automated the
                 <Link
                   href="https://en.wikipedia.org/wiki/Security_Assertion_Markup_Language"
                   target="_blank"
                   >SAML SSO</Link
                 >
-                process which reduced the development time from 8 hours to 10
-                minutes
+                setup process, reducing implementation time from 8 hours to 10
+                minutes.
               </li>
               <li>
-                <SegmentLead>OpenID Connect SSO</SegmentLead> Added
+                <SegmentLead>OpenID Connect SSO</SegmentLead>
+                Added
                 <Link
                   href="https://en.wikipedia.org/wiki/OpenID#OpenID_Connect_(OIDC)"
                   target="_blank"
                   >OpenID Connect</Link
                 >
-                capability to the platform
+                capability to the platform to enable seamless single sign-on for
+                users.
               </li>
               <li>
-                <SegmentLead>Frontend</SegmentLead> Rewrote an unstable
+                <SegmentLead>Frontend</SegmentLead>
+                Rewrote a popular yet unstable
                 <Link href="https://svelte.dev/" target="_blank">Svelte</Link>
-                application to a stable
+                application into a stable
                 <Link href="https://reactjs.org/" target="_blank">React</Link>
-                one
+                version.
               </li>
               <li>
-                <SegmentLead>Security</SegmentLead> Located and fixed mulitple
+                <SegmentLead>Security</SegmentLead>
+                Located and fixed multiple
                 <Link
                   href="https://en.wikipedia.org/wiki/Cross-site_scripting"
                   target="_blank"
                   >XSS vulnerabilities</Link
-                >
+                >.
               </li>
               <li>
                 <SegmentLead>Upgrade</SegmentLead> Upgraded the legacy platform
-                from PHP 5 to 7
+                from PHP 5 to PHP 7.
               </li>
               <li>
-                <SegmentLead>LRS</SegmentLead> Implemented full
+                <SegmentLead>LRS</SegmentLead>
+                Implemented full
                 <Link
                   href="https://en.wikipedia.org/wiki/Learning_Record_Store"
                   target="_blank"
                   >LRS</Link
                 >
-                capability in two existing platforms (PHP & C# .NET)
+                capability across two existing educational platforms (PHP & C#
+                .NET).
               </li>
               <li>
-                <SegmentLead>WooCommerce</SegmentLead> Automated the ordering
-                process between the learning platform and the
+                <SegmentLead>WooCommerce</SegmentLead>
+                Automated the ordering process between the learning platform and
+                the
                 <Link href="https://woocommerce.com/" target="_blank"
                   >WooCommerce</Link
                 >
-                webshop
+                webshop, increasing sales without manual intervention.
               </li>
             </ul>
           </Segment>
@@ -197,41 +189,41 @@ import Skills from "./Skills.vue";
             <Skills
               :labels="[
                 Skill.Php,
+                Skill.Typescript,
                 Skill.Javascript,
-                Skill.Sql,
                 Skill.MySQL,
-                Skill.Html,
-                Skill.Css,
+                Skill.Laravel,
+                Skill.WordPress,
+                Skill.Moodle,
                 Skill.UiUx,
-                Skill.RestApi,
-                Skill.Git,
-                Skill.Wordpress,
-                Skill.Oop,
+                Skill.DigitalOcean,
               ]"
             />
             <ul>
               <li>
-                <SegmentLead>CMS</SegmentLead> Designed and developed my own
-                Content Management System
+                <SegmentLead>CMS</SegmentLead> Designed and developed a custom
+                Content Management System to simplify website management for
+                non-technical clients.
               </li>
               <li>
-                <SegmentLead>Servers</SegmentLead> Setting up and maintaining
-                Centos/Ubuntu, Apache/Nginx, PHP and MySQL servers
+                <SegmentLead>Servers</SegmentLead> Set up and maintained
+                CentOS/Ubuntu, Apache/Nginx, PHP, and MySQL servers.
               </li>
               <li>
-                <SegmentLead>Wordpress</SegmentLead> Built multiple Wordpress
-                sites for small local businesses
+                <SegmentLead>WordPress</SegmentLead> Built multiple WordPress
+                sites for small local businesses and non-profit organizations,
+                including an award-winning website.
               </li>
               <li>
                 <SegmentLead>Plugins</SegmentLead> Created several custom
-                Wordpress webshop plugins
+                WordPress webshop plugins to simplify online store management.
               </li>
             </ul>
           </Segment>
           <Segment
             title="Full-stack developer"
             content="Innowijs"
-            subtitle="June 2018 - December 2018 (part-time)"
+            subtitle="June 2018 - December 2018"
             href="https://innowijs.nl/"
             target="_blank"
           >
@@ -239,45 +231,41 @@ import Skills from "./Skills.vue";
               :labels="[
                 Skill.Php,
                 Skill.Javascript,
-                Skill.Sql,
                 Skill.MySQL,
-                Skill.Html,
-                Skill.Css,
-                Skill.UiUx,
-                Skill.RestApi,
-                Skill.Wordpress,
+                Skill.WordPress,
                 Skill.Moodle,
+                Skill.DigitalOcean,
               ]"
             />
             <ul>
               <li>
                 <SegmentLead>Interactive tablet tour </SegmentLead> Developed an
-                interactive tablet tour for children visting a museum located in
-                The Hague
+                interactive tablet tour for children visiting a museum in The
+                Hague.
               </li>
               <li>
-                <SegmentLead>Online courses </SegmentLead> Added custom
-                interactivity to
+                <SegmentLead>Online courses </SegmentLead>
+                Added custom interactive features to
                 <Link
                   href="https://articulate.com/360/storyline"
                   target="_blank"
-                  >Articulate Storline</Link
+                  >Articulate Storyline</Link
                 >
-                online courses
+                online courses to boost user engagement.
               </li>
               <li>
                 <SegmentLead>Moodle</SegmentLead> Designed and developed a
                 modern
                 <Link href="https://moodle.org/" target="_blank">Moodle</Link>
-                theme
+                theme.
               </li>
               <li>
                 <SegmentLead>Library plugin</SegmentLead> Created a custom
-                online libary Wordpress plugin
+                online library WordPress plugin.
               </li>
               <li>
-                <SegmentLead>Charity site</SegmentLead> Built a Wordpress site
-                for a charity organisation
+                <SegmentLead>Charity site</SegmentLead> Built a WordPress site
+                for a local charity organization.
               </li>
             </ul>
           </Segment>

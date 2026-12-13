@@ -31,10 +31,10 @@ import Link from "@/components/Link.vue";
     </Segment>
     <Segment format="small" title="LinkedIn" icon="linkedin">
       <Link
-        href="https://www.linkedin.com/in/martijn-van-den-bosch-8a6574190"
+        href="https://www.linkedin.com/in/martijn-van-den-bosch-developer"
         target="_blank"
         variant="simple"
-        >https://www.linkedin.com/in/martijn-van-den-bosch-8a6574190</Link
+        >https://www.linkedin.com/in/martijn-van-den-bosch-developer</Link
       >
     </Segment>
   </div>

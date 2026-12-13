@@ -68,7 +68,7 @@ import { Skill } from "@/enums/skill";
           <Segment title="OhMyBrush">
             <p>
               OhMyBrush is a Hungarian beauty blog which won the Cosmopolitan
-              beauty blog of the year award in 2016. The Wordpress website used
+              beauty blog of the year award in 2016. The WordPress website used
               multiple themes over the years all desiged and developed by me. In
               2014 it got nominated as best designed blog by Cosmopolitan.
             </p>
@@ -79,7 +79,7 @@ import { Skill } from "@/enums/skill";
                 Skill.Html,
                 Skill.Css,
                 Skill.Git,
-                Skill.Wordpress,
+                Skill.WordPress,
               ]"
             />
           </Segment>
@@ -132,7 +132,7 @@ import { Skill } from "@/enums/skill";
           </Segment>
 
           <Segment
-            title="Wordpress Plugin Payhip Products"
+            title="WordPress Plugin Payhip Products"
             href="https://github.com/martijnvdb87/wordpress-plugin-payhip-products"
             target="_blank"
           >
@@ -141,11 +141,11 @@ import { Skill } from "@/enums/skill";
               <Link
                 href="https://github.com/martijnvdb87/wordpress-plugin-payhip-products"
                 target="_blank"
-                >Wordpress Payhip Products plugin</Link
+                >WordPress Payhip Products plugin</Link
               >
-              will display a list of your Payhip products on your Wordpress
+              will display a list of your Payhip products on your WordPress
               website. It allows your visitors to buy your Payhip products
-              directly from a Wordpress website.
+              directly from a WordPress website.
             </p>
             <Skills
               :labels="[
@@ -154,13 +154,13 @@ import { Skill } from "@/enums/skill";
                 Skill.Javascript,
                 Skill.Css,
                 Skill.Git,
-                Skill.Wordpress,
+                Skill.WordPress,
               ]"
             />
           </Segment>
 
           <Segment
-            title="Wordpress Plugin Tools"
+            title="WordPress Plugin Tools"
             href="https://github.com/martijnvdb87/wordpress-plugin-tools"
             target="_blank"
           >
@@ -169,10 +169,10 @@ import { Skill } from "@/enums/skill";
               <Link
                 href="https://github.com/martijnvdb87/wordpress-plugin-tools"
                 target="_blank"
-                >Wordpress Plugin Tools library</Link
+                >WordPress Plugin Tools library</Link
               >
               was made to simplify the proces of creating custom post types and
-              settings pages in Wordpress. The library can also be installed via
+              settings pages in WordPress. The library can also be installed via
               <Link
                 href="https://packagist.org/packages/martijnvdb/wordpress-plugin-tools"
                 target="_blank"
@@ -186,7 +186,7 @@ import { Skill } from "@/enums/skill";
                 Skill.Javascript,
                 Skill.Css,
                 Skill.Git,
-                Skill.Wordpress,
+                Skill.WordPress,
               ]"
             />
           </Segment>

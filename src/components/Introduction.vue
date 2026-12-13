@@ -1,22 +1,33 @@
 <script setup lang="ts">
-import Segment from '@/components/Segment.vue';
+import Segment from "@/components/Segment.vue";
+import Link from "./Link.vue";
 </script>
 
 <template>
   <div class="introduction">
     <Segment title="Introduction" icon="user">
       <p>
-        Self-taught full-stack developer from the Netherlands with over 25 years of experience in web development.
-        Specialized in front-end and back-end development, building scalable and maintainable applications using JavaScript/TypeScript, PHP, and SQL.
-        Passionate about leveraging technology to solve real-world problems. Focusing on practical solutions with a keen eye for detail.
-        Constantly working on personal projects.
+        Senior full-stack developer from the Netherlands with over 25 years of
+        experience building web applications. Specialized in building scalable
+        and maintainable applications mainly using TypeScript, PHP, and SQL.
+        Professional work experience digitalizing the medical and educational
+        sectors. Delivered products and solutions for
+        <Link href="https://belastingdienst.nl/" target="_blank"
+          >Belastingdienst</Link
+        >, <Link href="https://www.ns.nl/" target="_blank">NS</Link>,
+        <Link href="https://www.zorgdomein.nl/" target="_blank">ZorgDomein</Link
+        >,
+        <Link href="https://www.brabant.nl/" target="_blank"
+          >Provincie Noord-Brabant</Link
+        >
+        and various other organizations and municipalities.
       </p>
     </Segment>
   </div>
 </template>
 
 <style scoped lang="scss">
-  strong {
-    font-weight: 575;
-  }
+strong {
+  font-weight: 575;
+}
 </style>

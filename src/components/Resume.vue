@@ -1,12 +1,12 @@
 <script setup lang="ts">
-import { ref, onMounted, onUnmounted, Ref, h } from "vue";
+import { ref, onMounted, onUnmounted, Ref } from "vue";
 import Profile from "@/components/Profile.vue";
-import Skills from "@/components/Skills.vue";
 import Work from "@/components/Work.vue";
-import Education from "@/components/Education.vue";
+import Certificates from "@/components/Certificates.vue";
 import Info from "@/components/Info.vue";
 import QrCode from "@/components/QrCode.vue";
 import Introduction from "@/components/Introduction.vue";
+import Projects from "./Projects.vue";
 
 const resume: Ref<HTMLElement | undefined> = ref();
 const resumeDocument: Ref<HTMLElement | undefined> = ref();
@@ -70,8 +70,8 @@ const updateResumeContentScale = (): void => {
           <h3>Work experience</h3>
           <Work />
           <hr />
-          <h3>Education</h3>
-          <Education />
+          <h3>Certificates</h3>
+          <Certificates />
         </div>
       </div>
     </div>
@@ -114,7 +114,7 @@ const updateResumeContentScale = (): void => {
   }
 
   .resume__document-content-padding {
-    padding: 3.5rem 4rem;
+    padding: 3.25rem 3.75rem;
   }
 
   h3 {
@@ -216,7 +216,7 @@ const updateResumeContentScale = (): void => {
   }
 
   .work,
-  .education {
+  .certificates {
     .container {
       padding: 0;
       max-width: none;
@@ -238,16 +238,17 @@ const updateResumeContentScale = (): void => {
     }
   }
 
-  .education {
+  .certificates {
     ul {
       display: none;
     }
     .columns__column {
-      column-count: 2;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
     }
 
     .segment {
-      margin-bottom: 1rem;
+      margin-bottom: 0.75rem;
     }
   }
 
