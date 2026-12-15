@@ -16,14 +16,6 @@
     "priority": 70
   },
   {
-    "name": "Working at Ksyos",
-    "icon": "👨‍💻",
-    "date": "workday",
-    "time": ["08:00", "08:45"],
-    "duration": ["08:15", "08:45"],
-    "priority": 80
-  },
-  {
     "name": "Exercising",
     "icon": "🏋️",
     "date": "daily",

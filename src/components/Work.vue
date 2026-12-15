@@ -14,7 +14,7 @@ import Skills from "./Skills.vue";
           <Segment
             title="Senior full-stack developer"
             content="Ksyos"
-            subtitle="October 2022 - Present"
+            subtitle="October 2022 - December 2026"
             href="https://www.ksyos.nl/"
             target="_blank"
           >
